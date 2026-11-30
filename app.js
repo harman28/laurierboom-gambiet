@@ -15,10 +15,10 @@ const today=new Date().toISOString().slice(0,10);
 const RES=typeof RESULTS==='undefined'?[]:RESULTS;                      // results.js, edited by hand
 const dataResult=(us,round)=>{const f=DATA.fixtures[us].find(m=>m.round===round),r=f&&f.result;                  // read from Netstand by the daily update
  return r?{us:r.us,them:r.them,ours:r.boards.map(b=>({knsb:b.o.knsb,name:b.o.n,r:b.o.r,c:b.o.c,pts:b.p})),theirs:r.boards.map(b=>({knsb:b.t.knsb,name:b.t.n,r:b.t.r}))}:null};
-const resultFor=(us,round)=>RES.find(r=>r.team===us&&r.round===round)||dataResult(us,round);                  // a hand-entered entry in results.js wins
+const resultFor=(us,round)=>{const h=RES.find(r=>r.team===us&&r.round===round),d=dataResult(us,round);return h&&h.partial&&d?d:h||d};                  // a hand-entered entry in results.js wins
 const score=n=>String(n).replace(/\.5$/,'½').replace(/^0½$/,'½');       // 6.5 -> 6½, 0.5 -> ½
-const verdict=r=>r.us>r.them?'w':r.us<r.them?'l':'d';
-const resHtml=(r,long)=>`<span class="res ${verdict(r)}">${(long?{w:'Won',l:'Lost',d:'Drew'}:{w:'W',l:'L',d:'D'})[verdict(r)]} ${score(r.us)}–${score(r.them)}</span>`;
+const verdict=r=>r.partial?'d':r.us>r.them?'w':r.us<r.them?'l':'d';
+const resHtml=(r,long)=>r.partial?`<span class="res d">${long?'In progress':'Live'} ${score(r.us)}–${score(r.them)}</span>`:`<span class="res ${verdict(r)}">${(long?{w:'Won',l:'Lost',d:'Drew'}:{w:'W',l:'L',d:'D'})[verdict(r)]} ${score(r.us)}–${score(r.them)}</span>`;
 const nextOf=s=>DATA.fixtures[s].find(m=>m.date&&m.date>=today&&!resultFor(s,m.round));
 const mapsUrl=v=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v)}`;
 const venueOf=(us,m)=>m.home?T(us):T(m.opp);
@@ -103,12 +103,12 @@ const lastCard=()=>{const m=FIX.filter(x=>x.opp&&resultFor(cur,x.round)).pop();i
  return `<div class="card"><div class="mut">Last result · Round ${m.round}</div><div class="big">${resHtml(r,true)} <span class="mut" style="font-weight:400">against</span> ${T(m.opp).name}</div><p><a href="${link('opp',m.opp)}">Board by board →</a></p></div>`};
 function playedPage(m,t,r){const l=lineupFor(m.round),g=guess({...t,observed:[]});          // guess check uses the pre-match guess
  const them=r.theirs.map(x=>{const p=x.knsb&&byKnsb(t,x.knsb);return{n:x.name||(p&&p.n)||'?',r:x.r??(p&&p.r),knsb:x.knsb,note:x.note}});
- const hits=them.filter((q,i)=>q.knsb&&g[i]&&g[i].p.knsb===q.knsb).length, bres=p=>p===1?'1–0':p===0?'0–1':'½–½', cls=p=>p===1?'w':p===0?'l':'d';
+ const hits=them.filter((q,i)=>q.knsb&&g[i]&&g[i].p.knsb===q.knsb).length, bres=p=>p==null?'…':p===1?'1–0':p===0?'0–1':'½–½', cls=p=>p==null?'d':p===1?'w':p===0?'l':'d';
  const rows=r.ours.map((o,i)=>{const p=byKnsb(me,o.knsb)||{n:o.name,r:o.r},q=them[i],c=o.c||(l&&l.boards[i]?l.boards[i].colour:'');
-  return `<div class="bd"><span class="n">${i+1}</span><div class="pl"><b>${c?`<i class="sq ${c==='white'?'w':'b'}" title="${c}"></i>`:''}${nlFull(p.n)}</b><span>${o.r??p.r}</span></div><span class="bs ${cls(o.pts)}">${bres(o.pts)}</span><div class="pl"><b>${nlFull(q.n)}</b><span>${q.r||'unrated'}${q.note?` · ${q.note}`:''}</span></div></div>`}).join('');
+  return `<div class="bd"><span class="n">${i+1}</span><div class="pl"><b>${c?`<i class="sq ${c==='white'?'w':'b'}" title="${c}"></i>`:''}${nlFull(p.n)}</b><span>${(o.r??p.r)||'–'}</span></div><span class="bs ${cls(o.pts)}">${bres(o.pts)}</span><div class="pl"><b>${nlFull(q.n)}</b><span>${q.r||'unrated'}${q.note?` · ${q.note}`:''}</span></div></div>`}).join('');
  const lib=LIBS[t.club];
  return `<h1>${t.name}</h1><div class="score"><span>${me.name}</span><strong class="${verdict(r)}">${score(r.us)}–${score(r.them)}</strong><span>${t.name}</span></div>
- <p class="mut ctr">Round ${m.round} · ${fmt(m.date)} · ${venueHtml(cur,m)} (${m.home?'home':'away'})</p>
+ <p class="mut ctr">${r.partial?'In progress: boards marked … are still being played. ':''}Round ${m.round} · ${fmt(m.date)} · ${venueHtml(cur,m)} (${m.home?'home':'away'})</p>
  <div class="boards">${rows}</div>
  <p class="mut"><a href="https://sga.netstand.nl/pairings/view/${m.pairing}">Match on Netstand</a> · <a href="https://sga.netstand.nl/teams/view/${t.id}">Team page</a>${lib?` · <a href="${libUrl(lib)}">Game library</a>`:''}</p>
  <details><summary>Our pre-match guess for their line-up: ${hits} of ${them.length} boards right</summary>${board({...t,observed:[]})}</details>`}
