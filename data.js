@@ -321,6 +321,44 @@ const DATA = {
        "colour": "black"
       }
      ]
+    },
+    {
+     "round": 3,
+     "note": "Line-up as posted by Lars.",
+     "boards": [
+      {
+       "knsb": "9116998",
+       "colour": "black"
+      },
+      {
+       "knsb": "9129890",
+       "colour": "white"
+      },
+      {
+       "knsb": "9135775",
+       "colour": "black"
+      },
+      {
+       "knsb": "8571563",
+       "colour": "white"
+      },
+      {
+       "knsb": "9029889",
+       "colour": "black"
+      },
+      {
+       "knsb": "9141077",
+       "colour": "white"
+      },
+      {
+       "knsb": "9140648",
+       "colour": "black"
+      },
+      {
+       "knsb": "7990015",
+       "colour": "white"
+      }
+     ]
     }
    ],
    "observed": [
