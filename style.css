@@ -64,3 +64,8 @@ details{margin-top:1.4em}summary{cursor:pointer;color:var(--mut)}
 .score{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"s s" "a b";gap:2px 10px}
 .score strong{grid-area:s;font-size:2.6rem;line-height:1.15}.score span:first-child{grid-area:a}.score span:last-child{grid-area:b}
 @media(min-width:600px){.score{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"a s b";gap:12px}.score strong{font-size:2.4rem}}
+/* played-match page: more compact so the whole scoreboard fits on a phone screen */
+.boards .bd{padding:4px 0;gap:6px}.bd .pl b{line-height:1.15;font-size:.92rem}.bd .pl span{line-height:1.1;font-size:.78rem}
+.score{margin:4px 0 0}.score strong{font-size:2.1rem;line-height:1}.score span{font-size:.88rem;line-height:1.15}
+.ctr{font-size:.82rem;line-height:1.3;margin:.3em 0 .6em}
+@media(max-width:520px){main>h1{font-size:1.4rem;margin:0 0 .1em}main{padding-top:8px}}
