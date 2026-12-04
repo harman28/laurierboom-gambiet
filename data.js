@@ -543,8 +543,14 @@ const DATA = {
      "knsb": "8961392"
     },
     {
+     "n": "Zwart, A.K. (Karim)",
+     "r": 1993,
+     "id": 552995,
+     "knsb": "9131430"
+    },
+    {
      "n": "Soest van, W. (Wouter)",
-     "r": 1869,
+     "r": 1847,
      "id": 553020,
      "knsb": "9131650"
     },
@@ -556,7 +562,7 @@ const DATA = {
     },
     {
      "n": "Thoen, H. (Hylke)",
-     "r": 1642,
+     "r": 1628,
      "id": 553276,
      "knsb": "9134048"
     },
@@ -591,6 +597,19 @@ const DATA = {
       "9133377",
       "8961392",
       "8648013"
+     ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "8795534",
+      "8428684",
+      "9131650",
+      "9131430",
+      "8485301",
+      "9133377",
+      "9134048",
+      "8961392"
      ]
     }
    ]
@@ -1968,7 +1987,7 @@ const DATA = {
    "players": [
     {
      "n": "Koevoets, M.A.C. (Rinus)",
-     "r": 1769,
+     "r": 1775,
      "id": 514529,
      "knsb": "6742527",
      "last": {
@@ -1981,7 +2000,7 @@ const DATA = {
     },
     {
      "n": "Slooten van, R. (Rob)",
-     "r": 1726,
+     "r": 1736,
      "id": 517337,
      "knsb": "7501626",
      "last": {
@@ -1994,7 +2013,7 @@ const DATA = {
     },
     {
      "n": "Bergshoeff, G. (Bert)",
-     "r": 1544,
+     "r": 1564,
      "id": 518268,
      "knsb": "7672082",
      "last": {
@@ -2007,7 +2026,7 @@ const DATA = {
     },
     {
      "n": "Bouwhuis, S. (Simon)",
-     "r": 1540,
+     "r": 1545,
      "id": 522641,
      "knsb": "8352817"
     },
@@ -2026,7 +2045,7 @@ const DATA = {
     },
     {
      "n": "Baas, R.C. (Rob)",
-     "r": 1499,
+     "r": 1518,
      "id": 526179,
      "knsb": "8718589"
     },
@@ -2045,13 +2064,13 @@ const DATA = {
     },
     {
      "n": "Hofstee, P. (Piet)",
-     "r": 1734,
+     "r": 1723,
      "id": 538147,
      "knsb": "7186399"
     },
     {
      "n": "Feenstra, J. (Julian)",
-     "r": 1637,
+     "r": 1664,
      "id": 546248,
      "knsb": "8341245",
      "last": {
@@ -2077,13 +2096,13 @@ const DATA = {
     },
     {
      "n": "Clark, L.A. (Liam)",
-     "r": 1557,
+     "r": 1581,
      "id": 554321,
      "knsb": "9148634"
     },
     {
      "n": "Mantel, D.M.A. (Maxim)",
-     "r": 1650,
+     "r": 1612,
      "id": 557901,
      "knsb": "8805258"
     }
@@ -2129,13 +2148,13 @@ const DATA = {
    "players": [
     {
      "n": "Kotmans, R. (Rob)",
-     "r": 1776,
+     "r": 1743,
      "id": 512377,
      "knsb": "5955026"
     },
     {
      "n": "Flikweert, C. (Cees)",
-     "r": 1699,
+     "r": 1687,
      "id": 517854,
      "knsb": "7591331",
      "last": {
@@ -2148,13 +2167,13 @@ const DATA = {
     },
     {
      "n": "Jaarsveld, J. (Jos)",
-     "r": 1530,
+     "r": 1546,
      "id": 517855,
      "knsb": "7591342"
     },
     {
      "n": "Aarten, M.M. (Marjolein)",
-     "r": 1631,
+     "r": 1627,
      "id": 524085,
      "knsb": "8538442",
      "last": {
@@ -2167,7 +2186,7 @@ const DATA = {
     },
     {
      "n": "Wouters, F. (Fabio)",
-     "r": 1603,
+     "r": 1605,
      "id": 524444,
      "knsb": "8566613",
      "last": {
@@ -2180,7 +2199,7 @@ const DATA = {
     },
     {
      "n": "Contrera naranjo, N. (Néstor)",
-     "r": 1680,
+     "r": 1697,
      "id": 539933,
      "knsb": "9000486",
      "last": {
@@ -2193,7 +2212,7 @@ const DATA = {
     },
     {
      "n": "Vapor, K. (Keoni)",
-     "r": 1704,
+     "r": 1732,
      "id": 540021,
      "knsb": "9001355",
      "last": {
@@ -2206,7 +2225,7 @@ const DATA = {
     },
     {
      "n": "Oomen, S. (Samuel)",
-     "r": 1503,
+     "r": 1540,
      "id": 541505,
      "knsb": "9017448",
      "last": {
@@ -2225,7 +2244,7 @@ const DATA = {
     },
     {
      "n": "Melikyan, L. (Leo)",
-     "r": 0,
+     "r": 1715,
      "id": 550853,
      "knsb": "9112334",
      "last": {
@@ -2941,13 +2960,26 @@ const DATA = {
    "players": [
     {
      "n": "Kotmans, R. (Rob)",
-     "r": 1776,
+     "r": 1743,
      "id": 512377,
      "knsb": "5955026"
     },
     {
+     "n": "Heer de, J. (Jan)",
+     "r": 1699,
+     "id": 513055,
+     "knsb": "6095001",
+     "last": {
+      "team": "Amsterdam West 6",
+      "games": 7,
+      "avg": 3.71,
+      "min": 1,
+      "max": 6
+     }
+    },
+    {
      "n": "Haastere van, R. (Rob)",
-     "r": 1784,
+     "r": 1811,
      "id": 515701,
      "knsb": "7188698",
      "last": {
@@ -2986,19 +3018,19 @@ const DATA = {
     },
     {
      "n": "Walraven van, A. (Arie)",
-     "r": 1729,
+     "r": 1720,
      "id": 521067,
      "knsb": "8144257"
     },
     {
      "n": "Elliyasa, M. (Mehmet)",
-     "r": 1836,
+     "r": 1806,
      "id": 523880,
      "knsb": "8515947"
     },
     {
      "n": "Singh, S. (Satwik)",
-     "r": 1679,
+     "r": 1668,
      "id": 532806,
      "knsb": "8912706",
      "last": {
@@ -3011,22 +3043,9 @@ const DATA = {
     },
     {
      "n": "Gerritsen, D.W. (Diederik)",
-     "r": 1813,
+     "r": 1847,
      "id": 539704,
      "knsb": "8241167"
-    },
-    {
-     "n": "Kingma, N. (Nanne)",
-     "r": 1740,
-     "id": 524217,
-     "knsb": "8550003",
-     "last": {
-      "team": "Amsterdam West 6",
-      "games": 5,
-      "avg": 2.8,
-      "min": 2,
-      "max": 4
-     }
     },
     {
      "n": "Korteweg, P. (Peter)",
@@ -3042,16 +3061,16 @@ const DATA = {
      }
     },
     {
-     "n": "Heer de, J. (Jan)",
-     "r": 1699,
-     "id": 513055,
-     "knsb": "6095001",
+     "n": "Kingma, N. (Nanne)",
+     "r": 1740,
+     "id": 524217,
+     "knsb": "8550003",
      "last": {
       "team": "Amsterdam West 6",
-      "games": 7,
-      "avg": 3.71,
-      "min": 1,
-      "max": 6
+      "games": 5,
+      "avg": 2.8,
+      "min": 2,
+      "max": 4
      }
     }
    ],
@@ -3066,6 +3085,19 @@ const DATA = {
       "8144257",
       "8241167",
       "7291328",
+      "8912706"
+     ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "9105657",
+      "8241167",
+      "7480418",
+      "8144257",
+      "8515947",
+      "7291328",
+      "6095001",
       "8912706"
      ]
     }
@@ -3593,8 +3625,27 @@ const DATA = {
    "venueName": "De Schakel",
    "players": [
     {
+     "n": "Bergen, F.A.C. (Fred)",
+     "r": 1780,
+     "id": 512711,
+     "knsb": "6021466",
+     "last": {
+      "team": "Oosten-Toren 3",
+      "games": 8,
+      "avg": 2.0,
+      "min": 1,
+      "max": 3
+     }
+    },
+    {
+     "n": "Leene, W. (Wim)",
+     "r": 1801,
+     "id": 516130,
+     "knsb": "7280493"
+    },
+    {
      "n": "Duijm, M.J.A. (Marcel)",
-     "r": 1698,
+     "r": 1687,
      "id": 516414,
      "knsb": "7348693"
     },
@@ -3639,7 +3690,7 @@ const DATA = {
     },
     {
      "n": "Hoogendijk, J. (Jesca)",
-     "r": 1449,
+     "r": 1502,
      "id": 547532,
      "knsb": "9078465"
     },
@@ -3681,25 +3732,6 @@ const DATA = {
       "min": 3,
       "max": 8
      }
-    },
-    {
-     "n": "Bergen, F.A.C. (Fred)",
-     "r": 1780,
-     "id": 512711,
-     "knsb": "6021466",
-     "last": {
-      "team": "Oosten-Toren 3",
-      "games": 8,
-      "avg": 2.0,
-      "min": 1,
-      "max": 3
-     }
-    },
-    {
-     "n": "Leene, W. (Wim)",
-     "r": 1793,
-     "id": 516130,
-     "knsb": "7280493"
     }
    ],
    "observed": [
@@ -3715,6 +3747,19 @@ const DATA = {
       "9127778",
       "9078465"
      ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "7280493",
+      "9036797",
+      "9025797",
+      "6021466",
+      "9077860",
+      "8787372",
+      "9127778",
+      "8103040"
+     ]
     }
    ]
   },
@@ -3729,7 +3774,7 @@ const DATA = {
    "players": [
     {
      "n": "Wagenaar, A.M. (Anne)",
-     "r": 1565,
+     "r": 1589,
      "id": 547720,
      "knsb": "9079323",
      "last": {
@@ -3742,7 +3787,7 @@ const DATA = {
     },
     {
      "n": "Roberts, T. (Tom)",
-     "r": 1612,
+     "r": 1636,
      "id": 548202,
      "knsb": "9083041",
      "last": {
@@ -3755,7 +3800,7 @@ const DATA = {
     },
     {
      "n": "Yunusova, D.Y. (Dinara)",
-     "r": 1801,
+     "r": 1810,
      "id": 548203,
      "knsb": "9083052",
      "last": {
@@ -3768,7 +3813,7 @@ const DATA = {
     },
     {
      "n": "Rutten, N. (Nina)",
-     "r": 1597,
+     "r": 1617,
      "id": 548794,
      "knsb": "9088860",
      "last": {
@@ -3781,7 +3826,7 @@ const DATA = {
     },
     {
      "n": "Helmer, T. (Thor)",
-     "r": 1611,
+     "r": 1590,
      "id": 552854,
      "knsb": "9130132",
      "last": {
@@ -3794,7 +3839,7 @@ const DATA = {
     },
     {
      "n": "As van, M. (Mathieu)",
-     "r": 1700,
+     "r": 1696,
      "id": 552855,
      "knsb": "9130143",
      "last": {
@@ -3813,7 +3858,7 @@ const DATA = {
     },
     {
      "n": "Marczuk, W. (Wojciech)",
-     "r": 1776,
+     "r": 1763,
      "id": 553931,
      "knsb": "9017041",
      "last": {
@@ -3832,7 +3877,7 @@ const DATA = {
     },
     {
      "n": "Wagdy, A. (Ahmed)",
-     "r": 1822,
+     "r": 1796,
      "id": 557097,
      "knsb": "9063483"
     },
@@ -3873,6 +3918,19 @@ const DATA = {
       "9130143",
       "9130132",
       "9079323",
+      "9179181"
+     ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "9063483",
+      "9017041",
+      "9083052",
+      "9088860",
+      "9083041",
+      "9130143",
+      "9106174",
       "9179181"
      ]
     }
@@ -4042,14 +4100,14 @@ const DATA = {
       {
        "o": {
         "n": "Piurbeev, I.A. (Iurii)",
-        "r": 2078,
+        "r": 2068,
         "id": 553897,
         "c": "black",
         "knsb": "9101488"
        },
        "t": {
         "n": "Eijk van der, D. (Dick)",
-        "r": 2000,
+        "r": 1998,
         "id": 519313,
         "c": "white",
         "knsb": "7870148"
@@ -4059,14 +4117,14 @@ const DATA = {
       {
        "o": {
         "n": "Wild Propitius de, M. (Mark)",
-        "r": 1955,
+        "r": 1951,
         "id": 524448,
         "c": "white",
         "knsb": "8567702"
        },
        "t": {
         "n": "Wieringa, E.A. (Ric)",
-        "r": 1791,
+        "r": 1808,
         "id": 526121,
         "c": "black",
         "knsb": "8715795"
@@ -4076,14 +4134,14 @@ const DATA = {
       {
        "o": {
         "n": "Kruiff de, W. (Wilbert)",
-        "r": 1986,
+        "r": 1971,
         "id": 519542,
         "c": "black",
         "knsb": "7910540"
        },
        "t": {
         "n": "Dernier, R.P. (Raymond)",
-        "r": 1726,
+        "r": 1733,
         "id": 523806,
         "c": "white",
         "knsb": "8505728"
@@ -4093,14 +4151,14 @@ const DATA = {
       {
        "o": {
         "n": "Weijers, T.F. (Theo)",
-        "r": 1865,
+        "r": 1881,
         "id": 515677,
         "c": "white",
         "knsb": "7184496"
        },
        "t": {
         "n": "Admiraal, R.M. (Ron)",
-        "r": 1742,
+        "r": 1751,
         "id": 537021,
         "c": "black",
         "knsb": "8967365"
@@ -4110,14 +4168,14 @@ const DATA = {
       {
        "o": {
         "n": "Sanderse, G. (Gerard)",
-        "r": 1941,
+        "r": 1943,
         "id": 521892,
         "c": "black",
         "knsb": "8261440"
        },
        "t": {
         "n": "Vellekoop, A. (Alfred)",
-        "r": 1693,
+        "r": 1702,
         "id": 518259,
         "c": "white",
         "knsb": "7670751"
@@ -4127,14 +4185,14 @@ const DATA = {
       {
        "o": {
         "n": "Jong, C. (Casijn)",
-        "r": 1801,
+        "r": 1813,
         "id": 556651,
         "c": "white",
         "knsb": "8571563"
        },
        "t": {
         "n": "Steensma, F. (Frank)",
-        "r": 1702,
+        "r": 1708,
         "id": 514632,
         "c": "black",
         "knsb": "6768355"
@@ -4144,14 +4202,14 @@ const DATA = {
       {
        "o": {
         "n": "Geukes, R.B. (Rob)",
-        "r": 1719,
+        "r": 1736,
         "id": 517206,
         "c": "black",
         "knsb": "7473477"
        },
        "t": {
         "n": "Urbanus, P. (Peter)",
-        "r": 1701,
+        "r": 1690,
         "id": 514123,
         "c": "white",
         "knsb": "6452160"
@@ -4161,14 +4219,14 @@ const DATA = {
       {
        "o": {
         "n": "Hasnan, N. (Nadia)",
-        "r": 1739,
+        "r": 1732,
         "id": 517998,
         "c": "white",
         "knsb": "7625420"
        },
        "t": {
         "n": "Boom, H. (Harrie)",
-        "r": 1706,
+        "r": 1710,
         "id": 515363,
         "c": "black",
         "knsb": "7116142"
@@ -4191,14 +4249,14 @@ const DATA = {
       {
        "o": {
         "n": "Piurbeev, I.A. (Iurii)",
-        "r": 2078,
+        "r": 2068,
         "id": 553897,
         "c": "white",
         "knsb": "9101488"
        },
        "t": {
         "n": "Ozatas, O. (Okan)",
-        "r": 2044,
+        "r": 2018,
         "id": 548436,
         "c": "black",
         "knsb": "8652743"
@@ -4208,14 +4266,14 @@ const DATA = {
       {
        "o": {
         "n": "Weijers, T.F. (Theo)",
-        "r": 1865,
+        "r": 1881,
         "id": 515677,
         "c": "black",
         "knsb": "7184496"
        },
        "t": {
         "n": "Groot, P. (Pim)",
-        "r": 1960,
+        "r": 1943,
         "id": 519056,
         "c": "white",
         "knsb": "7829349"
@@ -4225,14 +4283,14 @@ const DATA = {
       {
        "o": {
         "n": "Wild Propitius de, M. (Mark)",
-        "r": 1955,
+        "r": 1951,
         "id": 524448,
         "c": "white",
         "knsb": "8567702"
        },
        "t": {
         "n": "Berg van den, L. (Leon)",
-        "r": 1833,
+        "r": 1869,
         "id": 548046,
         "c": "black",
         "knsb": "9023289"
@@ -4242,14 +4300,14 @@ const DATA = {
       {
        "o": {
         "n": "Kremer, M. (Mark)",
-        "r": 2187,
+        "r": 2191,
         "id": 542598,
         "c": "black",
         "knsb": "7079710"
        },
        "t": {
         "n": "Heijlman, M. (Martin)",
-        "r": 1927,
+        "r": 1915,
         "id": 514053,
         "c": "white",
         "knsb": "6415013"
@@ -4259,14 +4317,14 @@ const DATA = {
       {
        "o": {
         "n": "Sanderse, G. (Gerard)",
-        "r": 1941,
+        "r": 1943,
         "id": 521892,
         "c": "white",
         "knsb": "8261440"
        },
        "t": {
         "n": "Kortendijk, A.J. (Albert)",
-        "r": 1961,
+        "r": 1965,
         "id": 518468,
         "c": "black",
         "knsb": "7709262"
@@ -4276,14 +4334,14 @@ const DATA = {
       {
        "o": {
         "n": "Jong, C. (Casijn)",
-        "r": 1801,
+        "r": 1813,
         "id": 556651,
         "c": "black",
         "knsb": "8571563"
        },
        "t": {
         "n": "Veldhuijsen, K. (Klaas)",
-        "r": 1851,
+        "r": 1844,
         "id": 541731,
         "c": "white",
         "knsb": "7329663"
@@ -4293,14 +4351,14 @@ const DATA = {
       {
        "o": {
         "n": "Geukes, R.B. (Rob)",
-        "r": 1719,
+        "r": 1736,
         "id": 517206,
         "c": "white",
         "knsb": "7473477"
        },
        "t": {
         "n": "Dambrink, J.L. (Louis)",
-        "r": 1862,
+        "r": 1832,
         "id": 547808,
         "c": "black",
         "knsb": "6266942"
@@ -4310,14 +4368,14 @@ const DATA = {
       {
        "o": {
         "n": "Hasnan, N. (Nadia)",
-        "r": 1739,
+        "r": 1732,
         "id": 517998,
         "c": "black",
         "knsb": "7625420"
        },
        "t": {
         "n": "Kruijf, C.A. (Caspar)",
-        "r": 1921,
+        "r": 1919,
         "id": 515340,
         "c": "white",
         "knsb": "7108123"
@@ -4377,14 +4435,14 @@ const DATA = {
       {
        "o": {
         "n": "Garau, F. (Francesca)",
-        "r": 2007,
+        "r": 2003,
         "id": 556656,
         "c": "black",
         "knsb": "9129890"
        },
        "t": {
         "n": "Kotmans, R. (Rob)",
-        "r": 1776,
+        "r": 1743,
         "id": 512377,
         "c": "white",
         "knsb": "5955026"
@@ -4394,14 +4452,14 @@ const DATA = {
       {
        "o": {
         "n": "Bautista, K.C. (Keith)",
-        "r": 1857,
+        "r": 1898,
         "id": 556655,
         "c": "white",
         "knsb": "9116998"
        },
        "t": {
         "n": "Flikweert, C. (Cees)",
-        "r": 1699,
+        "r": 1687,
         "id": 517854,
         "c": "black",
         "knsb": "7591331"
@@ -4411,14 +4469,14 @@ const DATA = {
       {
        "o": {
         "n": "Jong, C. (Casijn)",
-        "r": 1801,
+        "r": 1813,
         "id": 556651,
         "c": "black",
         "knsb": "8571563"
        },
        "t": {
         "n": "Contrera naranjo, N. (Néstor)",
-        "r": 1680,
+        "r": 1697,
         "id": 539933,
         "c": "white",
         "knsb": "9000486"
@@ -4428,14 +4486,14 @@ const DATA = {
       {
        "o": {
         "n": "Linde van der, L. (Lars)",
-        "r": 1831,
+        "r": 1843,
         "id": 556657,
         "c": "white",
         "knsb": "9135775"
        },
        "t": {
         "n": "Vapor, K. (Keoni)",
-        "r": 1704,
+        "r": 1732,
         "id": 540021,
         "c": "black",
         "knsb": "9001355"
@@ -4452,7 +4510,7 @@ const DATA = {
        },
        "t": {
         "n": "Melikyan, L. (Leo)",
-        "r": 0,
+        "r": 1715,
         "id": 550853,
         "c": "white",
         "knsb": "9112334"
@@ -4469,7 +4527,7 @@ const DATA = {
        },
        "t": {
         "n": "Wouters, F. (Fabio)",
-        "r": 1603,
+        "r": 1605,
         "id": 524444,
         "c": "black",
         "knsb": "8566613"
@@ -4479,14 +4537,14 @@ const DATA = {
       {
        "o": {
         "n": "Singh, H. (Harman)",
-        "r": 1629,
+        "r": 1606,
         "id": 556653,
         "c": "black",
         "knsb": "9029889"
        },
        "t": {
         "n": "Jaarsveld, J. (Jos)",
-        "r": 1530,
+        "r": 1546,
         "id": 517855,
         "c": "white",
         "knsb": "7591342"
@@ -4503,7 +4561,7 @@ const DATA = {
        },
        "t": {
         "n": "Oomen, S. (Samuel)",
-        "r": 1503,
+        "r": 1540,
         "id": 541505,
         "c": "black",
         "knsb": "9017448"
@@ -4526,14 +4584,14 @@ const DATA = {
       {
        "o": {
         "n": "Bautista, K.C. (Keith)",
-        "r": 1857,
+        "r": 1898,
         "id": 556655,
         "c": "white",
         "knsb": "9116998"
        },
        "t": {
         "n": "Kroon, B. (Bart)",
-        "r": 1847,
+        "r": 1850,
         "id": 550769,
         "c": "black",
         "knsb": "8946377"
@@ -4543,14 +4601,14 @@ const DATA = {
       {
        "o": {
         "n": "Garau, F. (Francesca)",
-        "r": 2007,
+        "r": 2003,
         "id": 556656,
         "c": "black",
         "knsb": "9129890"
        },
        "t": {
         "n": "Hakvoort, R.C. (Remy)",
-        "r": 1815,
+        "r": 1802,
         "id": 520785,
         "c": "white",
         "knsb": "8104998"
@@ -4560,14 +4618,14 @@ const DATA = {
       {
        "o": {
         "n": "Jong, C. (Casijn)",
-        "r": 1801,
+        "r": 1813,
         "id": 556651,
         "c": "white",
         "knsb": "8571563"
        },
        "t": {
         "n": "Ersöz, B.H. (Baris)",
-        "r": 1647,
+        "r": 1640,
         "id": 536387,
         "c": "black",
         "knsb": "8959434"
@@ -4577,14 +4635,14 @@ const DATA = {
       {
        "o": {
         "n": "Linde van der, L. (Lars)",
-        "r": 1831,
+        "r": 1843,
         "id": 556657,
         "c": "black",
         "knsb": "9135775"
        },
        "t": {
         "n": "Voitsekhovskyi, V.V. (Vadym)",
-        "r": 1731,
+        "r": 1707,
         "id": 552719,
         "c": "white",
         "knsb": "9128845"
@@ -4601,7 +4659,7 @@ const DATA = {
        },
        "t": {
         "n": "Karman, E.J. (Evert Jan)",
-        "r": 1706,
+        "r": 1686,
         "id": 521115,
         "c": "black",
         "knsb": "8150186"
@@ -4611,14 +4669,14 @@ const DATA = {
       {
        "o": {
         "n": "Thoen, H. (Hylke)",
-        "r": 1642,
+        "r": 1628,
         "id": 553276,
         "c": "black",
         "knsb": "9134048"
        },
        "t": {
         "n": "Venema, P. (Philip)",
-        "r": 1786,
+        "r": 1781,
         "id": 542236,
         "c": "white",
         "knsb": "9025808"
@@ -4628,14 +4686,14 @@ const DATA = {
       {
        "o": {
         "n": "Singh, H. (Harman)",
-        "r": 1629,
+        "r": 1606,
         "id": 556653,
         "c": "white",
         "knsb": "9029889"
        },
        "t": {
         "n": "Cariga, R.B. (Ricky)",
-        "r": 1631,
+        "r": 1685,
         "id": 550338,
         "c": "black",
         "knsb": "9106185"
@@ -4645,14 +4703,14 @@ const DATA = {
       {
        "o": {
         "n": "Picozzi, L. (Luciano)",
-        "r": 1327,
+        "r": 1315,
         "id": 552212,
         "c": "black",
         "knsb": "9091951"
        },
        "t": {
         "n": "Bellamy, L.J. (Linda)",
-        "r": 1603,
+        "r": 1607,
         "id": 557133,
         "c": "white",
         "knsb": "8837554"
@@ -4675,7 +4733,7 @@ const DATA = {
       {
        "o": {
         "n": "Bautista, K.C. (Keith)",
-        "r": 1857,
+        "r": 1898,
         "id": 556655,
         "c": "black",
         "knsb": "9116998"
@@ -4692,7 +4750,7 @@ const DATA = {
       {
        "o": {
         "n": "Garau, F. (Francesca)",
-        "r": 2007,
+        "r": 2003,
         "id": 556656,
         "c": "white",
         "knsb": "9129890"
@@ -4709,14 +4767,14 @@ const DATA = {
       {
        "o": {
         "n": "Linde van der, L. (Lars)",
-        "r": 1831,
+        "r": 1843,
         "id": 556657,
         "c": "black",
         "knsb": "9135775"
        },
        "t": {
         "n": "Zanoli, O.P.J.M. (Olivier)",
-        "r": 1761,
+        "r": 1775,
         "id": 524654,
         "c": "white",
         "knsb": "8588470"
@@ -4726,14 +4784,14 @@ const DATA = {
       {
        "o": {
         "n": "Jong, C. (Casijn)",
-        "r": 1801,
+        "r": 1813,
         "id": 556651,
         "c": "white",
         "knsb": "8571563"
        },
        "t": {
         "n": "Willemssen, F.T. (Florian)",
-        "r": 1832,
+        "r": 1815,
         "id": 522957,
         "c": "black",
         "knsb": "8396762"
@@ -4743,14 +4801,14 @@ const DATA = {
       {
        "o": {
         "n": "Singh, H. (Harman)",
-        "r": 1629,
+        "r": 1606,
         "id": 556653,
         "c": "black",
         "knsb": "9029889"
        },
        "t": {
         "n": "Werf van der, P. (Peter)",
-        "r": 1823,
+        "r": 1791,
         "id": 517997,
         "c": "white",
         "knsb": "7625332"
@@ -4767,7 +4825,7 @@ const DATA = {
        },
        "t": {
         "n": "Zwerver, F. (Feico)",
-        "r": 1712,
+        "r": 1706,
         "id": 516235,
         "c": "black",
         "knsb": "7304649"
@@ -4801,7 +4859,7 @@ const DATA = {
        },
        "t": {
         "n": "Uiterwijk, C. (Camile)",
-        "r": 1666,
+        "r": 1660,
         "id": 551984,
         "c": "black",
         "knsb": "9124126"
@@ -4854,14 +4912,14 @@ const DATA = {
       {
        "o": {
         "n": "Budarin, K. (Konstantin)",
-        "r": 2001,
+        "r": 2015,
         "id": 550585,
         "c": "black",
         "knsb": "9109353"
        },
        "t": {
         "n": "Duijm, M.J.A. (Marcel)",
-        "r": 1698,
+        "r": 1687,
         "id": 516414,
         "c": "white",
         "knsb": "7348693"
@@ -4871,7 +4929,7 @@ const DATA = {
       {
        "o": {
         "n": "Rueb, S. (Sebastiaan)",
-        "r": 1798,
+        "r": 1942,
         "id": 554976,
         "c": "white",
         "knsb": "9155586"
@@ -4888,7 +4946,7 @@ const DATA = {
       {
        "o": {
         "n": "Bhadane, S. (Sourbh)",
-        "r": 1741,
+        "r": 1715,
         "id": 547584,
         "c": "black",
         "knsb": "9078740"
@@ -4905,7 +4963,7 @@ const DATA = {
       {
        "o": {
         "n": "Humerczyk, H.H. (Hubert)",
-        "r": 1825,
+        "r": 1799,
         "id": 552213,
         "c": "white",
         "knsb": "9093898"
@@ -4922,7 +4980,7 @@ const DATA = {
       {
        "o": {
         "n": "Coorn, W. (Willem Timo)",
-        "r": 1716,
+        "r": 1715,
         "id": 528439,
         "c": "black",
         "knsb": "8825597"
@@ -4939,7 +4997,7 @@ const DATA = {
       {
        "o": {
         "n": "Scheltema, J. (Job)",
-        "r": 0,
+        "r": 1926,
         "id": 556731,
         "c": "white",
         "knsb": "8386917"
@@ -4980,7 +5038,7 @@ const DATA = {
        },
        "t": {
         "n": "Hoogendijk, J. (Jesca)",
-        "r": 1449,
+        "r": 1502,
         "id": 547532,
         "c": "black",
         "knsb": "9078465"
@@ -5003,14 +5061,14 @@ const DATA = {
       {
        "o": {
         "n": "Budarin, K. (Konstantin)",
-        "r": 2001,
+        "r": 2015,
         "id": 550585,
         "c": "white",
         "knsb": "9109353"
        },
        "t": {
         "n": "Yunusova, D.Y. (Dinara)",
-        "r": 1801,
+        "r": 1810,
         "id": 548203,
         "c": "black",
         "knsb": "9083052"
@@ -5020,14 +5078,14 @@ const DATA = {
       {
        "o": {
         "n": "Rueb, S. (Sebastiaan)",
-        "r": 1798,
+        "r": 1942,
         "id": 554976,
         "c": "black",
         "knsb": "9155586"
        },
        "t": {
         "n": "Marczuk, W. (Wojciech)",
-        "r": 1776,
+        "r": 1763,
         "id": 553931,
         "c": "white",
         "knsb": "9017041"
@@ -5037,14 +5095,14 @@ const DATA = {
       {
        "o": {
         "n": "Bhadane, S. (Sourbh)",
-        "r": 1741,
+        "r": 1715,
         "id": 547584,
         "c": "white",
         "knsb": "9078740"
        },
        "t": {
         "n": "Roberts, T. (Tom)",
-        "r": 1612,
+        "r": 1636,
         "id": 548202,
         "c": "black",
         "knsb": "9083041"
@@ -5054,7 +5112,7 @@ const DATA = {
       {
        "o": {
         "n": "Humerczyk, H.H. (Hubert)",
-        "r": 1825,
+        "r": 1799,
         "id": 552213,
         "c": "black",
         "knsb": "9093898"
@@ -5071,14 +5129,14 @@ const DATA = {
       {
        "o": {
         "n": "Coorn, W. (Willem Timo)",
-        "r": 1716,
+        "r": 1715,
         "id": 528439,
         "c": "white",
         "knsb": "8825597"
        },
        "t": {
         "n": "As van, M. (Mathieu)",
-        "r": 1700,
+        "r": 1696,
         "id": 552855,
         "c": "black",
         "knsb": "9130143"
@@ -5088,14 +5146,14 @@ const DATA = {
       {
        "o": {
         "n": "Scheltema, J. (Job)",
-        "r": 0,
+        "r": 1926,
         "id": 556731,
         "c": "black",
         "knsb": "8386917"
        },
        "t": {
         "n": "Helmer, T. (Thor)",
-        "r": 1611,
+        "r": 1590,
         "id": 552854,
         "c": "white",
         "knsb": "9130132"
@@ -5105,14 +5163,14 @@ const DATA = {
       {
        "o": {
         "n": "Soest van, W. (Wouter)",
-        "r": 1869,
+        "r": 1847,
         "id": 553020,
         "c": "white",
         "knsb": "9131650"
        },
        "t": {
         "n": "Wagenaar, A.M. (Anne)",
-        "r": 1565,
+        "r": 1589,
         "id": 547720,
         "c": "black",
         "knsb": "9079323"
@@ -5196,7 +5254,7 @@ const DATA = {
        },
        "t": {
         "n": "Ran, M. (Mart)",
-        "r": 1732,
+        "r": 1739,
         "id": 517504,
         "c": "black",
         "knsb": "7527740"
@@ -5213,7 +5271,7 @@ const DATA = {
        },
        "t": {
         "n": "Berkelmans, W. (Wim)",
-        "r": 1614,
+        "r": 1678,
         "id": 552347,
         "c": "white",
         "knsb": "8030264"
@@ -5223,14 +5281,14 @@ const DATA = {
       {
        "o": {
         "n": "Soest van, W. (Wouter)",
-        "r": 1869,
+        "r": 1847,
         "id": 553020,
         "c": "white",
         "knsb": "9131650"
        },
        "t": {
         "n": "Kips, D. (David)",
-        "r": 1656,
+        "r": 1642,
         "id": 518489,
         "c": "black",
         "knsb": "7713860"
@@ -5240,14 +5298,14 @@ const DATA = {
       {
        "o": {
         "n": "Thoen, H. (Hylke)",
-        "r": 1642,
+        "r": 1628,
         "id": 553276,
         "c": "black",
         "knsb": "9134048"
        },
        "t": {
         "n": "Liesting, T.S. (Tomas)",
-        "r": 1812,
+        "r": 1780,
         "id": 553308,
         "c": "white",
         "knsb": "9134411"
@@ -5264,7 +5322,7 @@ const DATA = {
        },
        "t": {
         "n": "Kerkhoff, F.C. (Frans)",
-        "r": 1652,
+        "r": 1640,
         "id": 514413,
         "c": "black",
         "knsb": "6638324"
@@ -5281,7 +5339,7 @@ const DATA = {
        },
        "t": {
         "n": "Schalekamp, R. (Rob)",
-        "r": 1652,
+        "r": 1635,
         "id": 519799,
         "c": "white",
         "knsb": "7951845"
@@ -5298,7 +5356,7 @@ const DATA = {
        },
        "t": {
         "n": "Stolp, H.P. (Peter)",
-        "r": 1502,
+        "r": 1524,
         "id": 528230,
         "c": "black",
         "knsb": "8819855"
@@ -5315,7 +5373,7 @@ const DATA = {
        },
        "t": {
         "n": "Suurendonk, P. (Paul)",
-        "r": 1713,
+        "r": 1677,
         "id": 545792,
         "c": "white",
         "knsb": "7161209"
@@ -5337,7 +5395,149 @@ const DATA = {
     "date": "2026-12-03",
     "home": false,
     "opp": "amsterdam-west-6",
-    "pairing": 2614
+    "pairing": 2614,
+    "result": {
+     "us": 3.0,
+     "them": 5.0,
+     "boards": [
+      {
+       "o": {
+        "n": "Hasb, A. (Albraa)",
+        "r": 0,
+        "id": 559062,
+        "c": "white",
+        "knsb": "8795534"
+       },
+       "t": {
+        "n": "Korteweg, P. (Peter)",
+        "r": 2139,
+        "id": 550288,
+        "c": "black",
+        "knsb": "9105657"
+       },
+       "p": 0.0
+      },
+      {
+       "o": {
+        "n": "Varnica, M. (Milan)",
+        "r": 1730,
+        "id": 554402,
+        "c": "black",
+        "knsb": "8428684"
+       },
+       "t": {
+        "n": "Gerritsen, D.W. (Diederik)",
+        "r": 1847,
+        "id": 539704,
+        "c": "white",
+        "knsb": "8241167"
+       },
+       "p": 0.0
+      },
+      {
+       "o": {
+        "n": "Soest van, W. (Wouter)",
+        "r": 1847,
+        "id": 553020,
+        "c": "white",
+        "knsb": "9131650"
+       },
+       "t": {
+        "n": "Berg van den, B. (Bas)",
+        "r": 1775,
+        "id": 517245,
+        "c": "black",
+        "knsb": "7480418"
+       },
+       "p": 1.0
+      },
+      {
+       "o": {
+        "n": "Zwart, A.K. (Karim)",
+        "r": 1993,
+        "id": 552995,
+        "c": "black",
+        "knsb": "9131430"
+       },
+       "t": {
+        "n": "Walraven van, A. (Arie)",
+        "r": 1720,
+        "id": 521067,
+        "c": "white",
+        "knsb": "8144257"
+       },
+       "p": 0.5
+      },
+      {
+       "o": {
+        "n": "Fries de, J. (Jan)",
+        "r": 1729,
+        "id": 523620,
+        "c": "white",
+        "knsb": "8485301"
+       },
+       "t": {
+        "n": "Elliyasa, M. (Mehmet)",
+        "r": 1806,
+        "id": 523880,
+        "c": "black",
+        "knsb": "8515947"
+       },
+       "p": 0.0
+      },
+      {
+       "o": {
+        "n": "Alaskari, M. (Mouhanad)",
+        "r": 1583,
+        "id": 553198,
+        "c": "black",
+        "knsb": "9133377"
+       },
+       "t": {
+        "n": "Sanders, R.A.B. (Ralph)",
+        "r": 1719,
+        "id": 516193,
+        "c": "white",
+        "knsb": "7291328"
+       },
+       "p": 0.5
+      },
+      {
+       "o": {
+        "n": "Thoen, H. (Hylke)",
+        "r": 1628,
+        "id": 553276,
+        "c": "white",
+        "knsb": "9134048"
+       },
+       "t": {
+        "n": "Heer de, J. (Jan)",
+        "r": 1699,
+        "id": 513055,
+        "c": "black",
+        "knsb": "6095001"
+       },
+       "p": 1.0
+      },
+      {
+       "o": {
+        "n": "Boorder de, M. (Mark)",
+        "r": 1498,
+        "id": 536546,
+        "c": "black",
+        "knsb": "8961392"
+       },
+       "t": {
+        "n": "Singh, S. (Satwik)",
+        "r": 1668,
+        "id": 532806,
+        "c": "white",
+        "knsb": "8912706"
+       },
+       "p": 0.0
+      }
+     ]
+    }
    },
    {
     "round": 4,
