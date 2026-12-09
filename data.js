@@ -24,7 +24,7 @@ const DATA = {
    "players": [
     {
      "n": "Weijers, T.F. (Theo)",
-     "r": 1865,
+     "r": 1881,
      "id": 515677,
      "knsb": "7184496",
      "last": {
@@ -37,7 +37,7 @@ const DATA = {
     },
     {
      "n": "Geukes, R.B. (Rob)",
-     "r": 1719,
+     "r": 1736,
      "id": 517206,
      "knsb": "7473477",
      "last": {
@@ -50,7 +50,7 @@ const DATA = {
     },
     {
      "n": "Hasnan, N. (Nadia)",
-     "r": 1739,
+     "r": 1732,
      "id": 517998,
      "knsb": "7625420",
      "last": {
@@ -63,7 +63,7 @@ const DATA = {
     },
     {
      "n": "Kruiff de, W. (Wilbert)",
-     "r": 1986,
+     "r": 1971,
      "id": 519542,
      "knsb": "7910540",
      "last": {
@@ -76,7 +76,7 @@ const DATA = {
     },
     {
      "n": "Sanderse, G. (Gerard)",
-     "r": 1941,
+     "r": 1943,
      "id": 521892,
      "knsb": "8261440",
      "last": {
@@ -89,7 +89,7 @@ const DATA = {
     },
     {
      "n": "Wild Propitius de, M. (Mark)",
-     "r": 1955,
+     "r": 1951,
      "id": 524448,
      "knsb": "8567702",
      "last": {
@@ -102,13 +102,13 @@ const DATA = {
     },
     {
      "n": "Kremer, M. (Mark)",
-     "r": 2187,
+     "r": 2191,
      "id": 542598,
      "knsb": "7079710"
     },
     {
      "n": "Piurbeev, I.A. (Iurii)",
-     "r": 2078,
+     "r": 2068,
      "id": 553897,
      "knsb": "9101488",
      "last": {
@@ -121,7 +121,7 @@ const DATA = {
     },
     {
      "n": "Jong, C. (Casijn)",
-     "r": 1801,
+     "r": 1813,
      "id": 556651,
      "knsb": "8571563"
     },
@@ -179,13 +179,13 @@ const DATA = {
    "players": [
     {
      "n": "Picozzi, L. (Luciano)",
-     "r": 1327,
+     "r": 1315,
      "id": 552212,
      "knsb": "9091951"
     },
     {
      "n": "Thoen, H. (Hylke)",
-     "r": 1642,
+     "r": 1628,
      "id": 553276,
      "knsb": "9134048"
     },
@@ -197,13 +197,13 @@ const DATA = {
     },
     {
      "n": "Jong, C. (Casijn)",
-     "r": 1801,
+     "r": 1813,
      "id": 556651,
      "knsb": "8571563"
     },
     {
      "n": "Singh, H. (Harman)",
-     "r": 1629,
+     "r": 1606,
      "id": 556653,
      "knsb": "9029889"
     },
@@ -215,19 +215,19 @@ const DATA = {
     },
     {
      "n": "Bautista, K.C. (Keith)",
-     "r": 1857,
+     "r": 1898,
      "id": 556655,
      "knsb": "9116998"
     },
     {
      "n": "Garau, F. (Francesca)",
-     "r": 2007,
+     "r": 2003,
      "id": 556656,
      "knsb": "9129890"
     },
     {
      "n": "Linde van der, L. (Lars)",
-     "r": 1831,
+     "r": 1843,
      "id": 556657,
      "knsb": "9135775"
     },
@@ -414,25 +414,25 @@ const DATA = {
    "players": [
     {
      "n": "Coorn, W. (Willem Timo)",
-     "r": 1716,
+     "r": 1715,
      "id": 528439,
      "knsb": "8825597"
     },
     {
      "n": "Bhadane, S. (Sourbh)",
-     "r": 1741,
+     "r": 1715,
      "id": 547584,
      "knsb": "9078740"
     },
     {
      "n": "Budarin, K. (Konstantin)",
-     "r": 2001,
+     "r": 2015,
      "id": 550585,
      "knsb": "9109353"
     },
     {
      "n": "Humerczyk, H.H. (Hubert)",
-     "r": 1825,
+     "r": 1799,
      "id": 552213,
      "knsb": "9093898"
     },
@@ -444,7 +444,7 @@ const DATA = {
     },
     {
      "n": "Soest van, W. (Wouter)",
-     "r": 1869,
+     "r": 1847,
      "id": 553020,
      "knsb": "9131650"
     },
@@ -462,7 +462,7 @@ const DATA = {
     },
     {
      "n": "Rueb, S. (Sebastiaan)",
-     "r": 1798,
+     "r": 1942,
      "id": 554976,
      "knsb": "9155586",
      "last": {
@@ -475,7 +475,7 @@ const DATA = {
     },
     {
      "n": "Scheltema, J. (Job)",
-     "r": 0,
+     "r": 1926,
      "id": 556731,
      "knsb": "8386917"
     },
@@ -625,13 +625,13 @@ const DATA = {
    "players": [
     {
      "n": "Kotmans, R. (Rob)",
-     "r": 1776,
+     "r": 1743,
      "id": 512377,
      "knsb": "5955026"
     },
     {
      "n": "Duin, R.J.A. (Roelf Jan)",
-     "r": 1760,
+     "r": 1773,
      "id": 520044,
      "knsb": "7992501",
      "last": {
@@ -644,7 +644,7 @@ const DATA = {
     },
     {
      "n": "Wiel van de, S.W.A. (Sander)",
-     "r": 1789,
+     "r": 1780,
      "id": 522225,
      "knsb": "8293890",
      "last": {
@@ -657,13 +657,13 @@ const DATA = {
     },
     {
      "n": "Elliyasa, M. (Mehmet)",
-     "r": 1836,
+     "r": 1806,
      "id": 523880,
      "knsb": "8515947"
     },
     {
      "n": "Broerse, M.J. (Milo)",
-     "r": 1802,
+     "r": 1818,
      "id": 526014,
      "knsb": "8708502",
      "last": {
@@ -676,19 +676,19 @@ const DATA = {
     },
     {
      "n": "Knegt de, J. (Jaap)",
-     "r": 1809,
+     "r": 1786,
      "id": 537753,
      "knsb": "8978398"
     },
     {
      "n": "Gerritsen, D.W. (Diederik)",
-     "r": 1813,
+     "r": 1847,
      "id": 539704,
      "knsb": "8241167"
     },
     {
      "n": "Plukkel, S.P.M. (Simon)",
-     "r": 1729,
+     "r": 1752,
      "id": 539964,
      "knsb": "8460903",
      "last": {
@@ -701,7 +701,7 @@ const DATA = {
     },
     {
      "n": "Krajenbrink, M.J. (Menno)",
-     "r": 1887,
+     "r": 1865,
      "id": 546100,
      "knsb": "8170349",
      "last": {
@@ -714,7 +714,7 @@ const DATA = {
     },
     {
      "n": "Krol van de, S.T. (Sernin)",
-     "r": 1819,
+     "r": 1813,
      "id": 548183,
      "knsb": "8120310",
      "last": {
@@ -727,7 +727,7 @@ const DATA = {
     },
     {
      "n": "Westra, G. (Ger)",
-     "r": 1796,
+     "r": 1844,
      "id": 552393,
      "knsb": "8152496",
      "last": {
@@ -779,7 +779,7 @@ const DATA = {
    "players": [
     {
      "n": "Banning van, J. (Jan)",
-     "r": 1866,
+     "r": 1876,
      "id": 513646,
      "knsb": "6221512",
      "last": {
@@ -791,20 +791,26 @@ const DATA = {
      }
     },
     {
+     "n": "Bauduin, A. (Arthur)",
+     "r": 1913,
+     "id": 515780,
+     "knsb": "7207519"
+    },
+    {
      "n": "Thewissen, B.T. (Boudewijn)",
-     "r": 1847,
+     "r": 1833,
      "id": 520319,
      "knsb": "8040571"
     },
     {
      "n": "Suyderhoud, W.C. (Wim)",
-     "r": 1756,
+     "r": 1764,
      "id": 520835,
      "knsb": "8111301"
     },
     {
      "n": "Venema, C. (Coen)",
-     "r": 1773,
+     "r": 1760,
      "id": 521050,
      "knsb": "8140781"
     },
@@ -816,13 +822,13 @@ const DATA = {
     },
     {
      "n": "Timmerman, J.T.J. (Jan)",
-     "r": 1903,
+     "r": 1939,
      "id": 523242,
      "knsb": "8436835"
     },
     {
      "n": "Vlis van der, P. (Peter)",
-     "r": 1816,
+     "r": 1827,
      "id": 523891,
      "knsb": "8517872",
      "last": {
@@ -835,7 +841,7 @@ const DATA = {
     },
     {
      "n": "Keuken, M.P. (Menno)",
-     "r": 1823,
+     "r": 1813,
      "id": 526135,
      "knsb": "8716774",
      "last": {
@@ -848,9 +854,15 @@ const DATA = {
     },
     {
      "n": "Fritschy, P. (Pieter)",
-     "r": 1969,
+     "r": 1962,
      "id": 535114,
      "knsb": "8943671"
+    },
+    {
+     "n": "Hof van 't, G. (Gert)",
+     "r": 1768,
+     "id": 559269,
+     "knsb": "8247723"
     }
    ],
    "observed": [
@@ -879,6 +891,19 @@ const DATA = {
       "8140781",
       "8111301"
      ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "6221512",
+      "7207519",
+      "8040571",
+      "8436835",
+      "8247723",
+      "8111301",
+      "8517872",
+      "8140781"
+     ]
     }
    ]
   },
@@ -893,7 +918,7 @@ const DATA = {
    "players": [
     {
      "n": "Lonkhuyzen van, H. (Henk)",
-     "r": 1616,
+     "r": 1618,
      "id": 513669,
      "knsb": "6226077",
      "last": {
@@ -906,7 +931,7 @@ const DATA = {
     },
     {
      "n": "Geertsema, P.J. (Piet)",
-     "r": 1916,
+     "r": 1957,
      "id": 514212,
      "knsb": "6524529",
      "last": {
@@ -919,7 +944,7 @@ const DATA = {
     },
     {
      "n": "Hogerwerf, J.G.F.M. (Jacques)",
-     "r": 1810,
+     "r": 1803,
      "id": 514820,
      "knsb": "6926227",
      "last": {
@@ -932,7 +957,7 @@ const DATA = {
     },
     {
      "n": "Verschueren, P.A.M. (Peter)",
-     "r": 1881,
+     "r": 1910,
      "id": 516992,
      "knsb": "7440653",
      "last": {
@@ -945,13 +970,13 @@ const DATA = {
     },
     {
      "n": "Piller, R. (Richard)",
-     "r": 1779,
+     "r": 1797,
      "id": 516994,
      "knsb": "7440675"
     },
     {
      "n": "Hattum van, A.H. (Lex)",
-     "r": 1699,
+     "r": 1677,
      "id": 517489,
      "knsb": "7526057",
      "last": {
@@ -964,7 +989,7 @@ const DATA = {
     },
     {
      "n": "Cicek, M. (Mladen)",
-     "r": 1767,
+     "r": 1782,
      "id": 518139,
      "knsb": "7649125",
      "last": {
@@ -977,7 +1002,7 @@ const DATA = {
     },
     {
      "n": "Beentjes, K. (Koen)",
-     "r": 1881,
+     "r": 1868,
      "id": 522063,
      "knsb": "8279040",
      "last": {
@@ -990,7 +1015,7 @@ const DATA = {
     },
     {
      "n": "Jong de, M. (Maarten)",
-     "r": 1822,
+     "r": 1835,
      "id": 527114,
      "knsb": "8771961",
      "last": {
@@ -1003,13 +1028,13 @@ const DATA = {
     },
     {
      "n": "Bhutani, G. (Granth)",
-     "r": 1666,
+     "r": 1710,
      "id": 546292,
      "knsb": "9066332"
     },
     {
      "n": "Rajpurkar, V. (Vivaan)",
-     "r": 1532,
+     "r": 1585,
      "id": 557970,
      "knsb": "9115744"
     }
@@ -1054,13 +1079,13 @@ const DATA = {
    "players": [
     {
      "n": "Urbanus, P. (Peter)",
-     "r": 1701,
+     "r": 1690,
      "id": 514123,
      "knsb": "6452160"
     },
     {
      "n": "Steensma, F. (Frank)",
-     "r": 1702,
+     "r": 1708,
      "id": 514632,
      "knsb": "6768355",
      "last": {
@@ -1073,7 +1098,7 @@ const DATA = {
     },
     {
      "n": "Boom, H. (Harrie)",
-     "r": 1706,
+     "r": 1710,
      "id": 515363,
      "knsb": "7116142",
      "last": {
@@ -1086,7 +1111,7 @@ const DATA = {
     },
     {
      "n": "Vellekoop, A. (Alfred)",
-     "r": 1693,
+     "r": 1702,
      "id": 518259,
      "knsb": "7670751",
      "last": {
@@ -1099,7 +1124,7 @@ const DATA = {
     },
     {
      "n": "Eijk van der, D. (Dick)",
-     "r": 2000,
+     "r": 1998,
      "id": 519313,
      "knsb": "7870148",
      "last": {
@@ -1112,13 +1137,13 @@ const DATA = {
     },
     {
      "n": "Dernier, R.P. (Raymond)",
-     "r": 1726,
+     "r": 1733,
      "id": 523806,
      "knsb": "8505728"
     },
     {
      "n": "Wieringa, E.A. (Ric)",
-     "r": 1791,
+     "r": 1808,
      "id": 526121,
      "knsb": "8715795",
      "last": {
@@ -1131,7 +1156,7 @@ const DATA = {
     },
     {
      "n": "Admiraal, R.M. (Ron)",
-     "r": 1742,
+     "r": 1751,
      "id": 537021,
      "knsb": "8967365"
     }
@@ -1176,7 +1201,7 @@ const DATA = {
    "players": [
     {
      "n": "Heijlman, M. (Martin)",
-     "r": 1927,
+     "r": 1915,
      "id": 514053,
      "knsb": "6415013",
      "last": {
@@ -1189,7 +1214,7 @@ const DATA = {
     },
     {
      "n": "Kruijf, C.A. (Caspar)",
-     "r": 1921,
+     "r": 1919,
      "id": 515340,
      "knsb": "7108123"
     },
@@ -1221,7 +1246,7 @@ const DATA = {
     },
     {
      "n": "Kortendijk, A.J. (Albert)",
-     "r": 1961,
+     "r": 1965,
      "id": 518468,
      "knsb": "7709262",
      "last": {
@@ -1234,7 +1259,7 @@ const DATA = {
     },
     {
      "n": "Groot, P. (Pim)",
-     "r": 1960,
+     "r": 1943,
      "id": 519056,
      "knsb": "7829349",
      "last": {
@@ -1247,13 +1272,13 @@ const DATA = {
     },
     {
      "n": "Veldhuijsen, K. (Klaas)",
-     "r": 1851,
+     "r": 1844,
      "id": 541731,
      "knsb": "7329663"
     },
     {
      "n": "Dambrink, J.L. (Louis)",
-     "r": 1862,
+     "r": 1832,
      "id": 547808,
      "knsb": "6266942",
      "last": {
@@ -1266,13 +1291,13 @@ const DATA = {
     },
     {
      "n": "Berg van den, L. (Leon)",
-     "r": 1833,
+     "r": 1869,
      "id": 548046,
      "knsb": "9023289"
     },
     {
      "n": "Ozatas, O. (Okan)",
-     "r": 2044,
+     "r": 2018,
      "id": 548436,
      "knsb": "8652743"
     },
@@ -1284,7 +1309,7 @@ const DATA = {
     },
     {
      "n": "Alexandrov, M. (Matvey)",
-     "r": 2022,
+     "r": 2028,
      "id": 556462,
      "knsb": "9000398"
     }
@@ -1329,13 +1354,13 @@ const DATA = {
    "players": [
     {
      "n": "Rijkom van, E.P. (Eric)",
-     "r": 1806,
+     "r": 1797,
      "id": 517189,
      "knsb": "7469660"
     },
     {
      "n": "Maas van der, J. (Johan)",
-     "r": 1820,
+     "r": 1810,
      "id": 518130,
      "knsb": "7648102",
      "last": {
@@ -1348,7 +1373,7 @@ const DATA = {
     },
     {
      "n": "Rue de, M.P. (Mischa)",
-     "r": 1848,
+     "r": 1862,
      "id": 518549,
      "knsb": "7726565",
      "last": {
@@ -1361,13 +1386,13 @@ const DATA = {
     },
     {
      "n": "Roo de, A. (Albert)",
-     "r": 1711,
+     "r": 1692,
      "id": 521210,
      "knsb": "8162000"
     },
     {
      "n": "Rekelhof, M. (Martin)",
-     "r": 1717,
+     "r": 1709,
      "id": 521545,
      "knsb": "8211379",
      "last": {
@@ -1380,7 +1405,7 @@ const DATA = {
     },
     {
      "n": "Bakker, T.J. (Theo)",
-     "r": 1743,
+     "r": 1744,
      "id": 522040,
      "knsb": "8276752",
      "last": {
@@ -1393,13 +1418,13 @@ const DATA = {
     },
     {
      "n": "Wiering, A. (Arjen)",
-     "r": 1744,
+     "r": 1728,
      "id": 524776,
      "knsb": "8603716"
     },
     {
      "n": "Veen van der, A. (Ailko)",
-     "r": 1709,
+     "r": 1710,
      "id": 524966,
      "knsb": "8614639",
      "last": {
@@ -1412,13 +1437,13 @@ const DATA = {
     },
     {
      "n": "Sloot, G. (Gerben)",
-     "r": 1785,
+     "r": 1776,
      "id": 527139,
      "knsb": "8772643"
     },
     {
      "n": "Hulsing, M. (Martin)",
-     "r": 1748,
+     "r": 1739,
      "id": 534652,
      "knsb": "8938127",
      "last": {
@@ -1483,55 +1508,61 @@ const DATA = {
    "players": [
     {
      "n": "Krop, H.A. (Henri)",
-     "r": 1920,
+     "r": 1931,
      "id": 512623,
      "knsb": "6004922"
     },
     {
      "n": "Moene, W. (Wim)",
-     "r": 2085,
+     "r": 2089,
      "id": 519057,
      "knsb": "7829371"
     },
     {
      "n": "Boer de, H. (Harold)",
-     "r": 1946,
+     "r": 1948,
      "id": 519539,
      "knsb": "7910474"
     },
     {
      "n": "Lucas, O. (Olav)",
-     "r": 1932,
+     "r": 1922,
      "id": 520831,
      "knsb": "8111048"
     },
     {
      "n": "Boot, H. (Henk)",
-     "r": 2007,
+     "r": 2000,
      "id": 521213,
      "knsb": "8162088"
     },
     {
+     "n": "Elgersma, J.W. (Hanneke)",
+     "r": 1670,
+     "id": 523582,
+     "knsb": "8481539"
+    },
+    {
      "n": "Kollen, L. (Luca)",
-     "r": 1845,
+     "r": 1830,
      "id": 528155,
      "knsb": "8816698"
     },
     {
      "n": "Patil, N. (Neev)",
-     "r": 1750,
+     "r": 1800,
      "id": 535277,
      "knsb": "8945530"
     },
     {
      "n": "Rahimi, L. (Leon Darius)",
-     "r": 1859,
+     "r": 1841,
      "id": 546256,
      "knsb": "9065826"
     },
     {
      "n": "Gupta, V. (Vihaan)",
-     "r": 1777,
+     "r": 1738,
      "id": 554971,
      "knsb": "9140428"
     }
@@ -1562,6 +1593,19 @@ const DATA = {
       "8945530",
       "9140428"
      ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "8162088",
+      "9065826",
+      "8111048",
+      "7829371",
+      "6004922",
+      "8816698",
+      "8481539",
+      "9140428"
+     ]
     }
    ]
   },
@@ -1576,13 +1620,13 @@ const DATA = {
    "players": [
     {
      "n": "Zwerver, F. (Feico)",
-     "r": 1712,
+     "r": 1706,
      "id": 516235,
      "knsb": "7304649"
     },
     {
      "n": "Werf van der, P. (Peter)",
-     "r": 1823,
+     "r": 1791,
      "id": 517997,
      "knsb": "7625332",
      "last": {
@@ -1595,7 +1639,7 @@ const DATA = {
     },
     {
      "n": "Willemssen, F.T. (Florian)",
-     "r": 1832,
+     "r": 1815,
      "id": 522957,
      "knsb": "8396762",
      "last": {
@@ -1608,7 +1652,7 @@ const DATA = {
     },
     {
      "n": "Varnica, A. (Aleks)",
-     "r": 1755,
+     "r": 1739,
      "id": 523180,
      "knsb": "8428695"
     },
@@ -1620,7 +1664,7 @@ const DATA = {
     },
     {
      "n": "Zanoli, O.P.J.M. (Olivier)",
-     "r": 1761,
+     "r": 1775,
      "id": 524654,
      "knsb": "8588470"
     },
@@ -1652,7 +1696,7 @@ const DATA = {
     },
     {
      "n": "Uiterwijk, C. (Camile)",
-     "r": 1666,
+     "r": 1660,
      "id": 551984,
      "knsb": "9124126"
     }
@@ -1698,7 +1742,7 @@ const DATA = {
    "players": [
     {
      "n": "Visscher, R. (Robbert)",
-     "r": 1643,
+     "r": 1661,
      "id": 534390,
      "knsb": "8935036",
      "last": {
@@ -1711,13 +1755,13 @@ const DATA = {
     },
     {
      "n": "Schot, A. (Aron)",
-     "r": 1542,
+     "r": 1549,
      "id": 534680,
      "knsb": "8938490"
     },
     {
      "n": "Korpelshoek, V. (Vincent)",
-     "r": 1890,
+     "r": 1883,
      "id": 540643,
      "knsb": "9007702"
     },
@@ -1749,13 +1793,13 @@ const DATA = {
     },
     {
      "n": "Herrero, R. (Robert)",
-     "r": 1735,
+     "r": 1781,
      "id": 552845,
      "knsb": "9130022"
     },
     {
      "n": "Arcilla, R. (Rogelio)",
-     "r": 1617,
+     "r": 1588,
      "id": 553880,
      "knsb": "9143640"
     },
@@ -1786,7 +1830,7 @@ const DATA = {
     },
     {
      "n": "Thivan, G. (Gunawardana)",
-     "r": 1690,
+     "r": 1713,
      "id": 653023,
      "knsb": "9191237"
     }
@@ -1832,13 +1876,13 @@ const DATA = {
    "players": [
     {
      "n": "Hedel van, L. (Léon)",
-     "r": 1736,
+     "r": 1716,
      "id": 517410,
      "knsb": "7513616"
     },
     {
      "n": "Haak, M. (Michiel)",
-     "r": 1762,
+     "r": 1759,
      "id": 524025,
      "knsb": "8531358",
      "last": {
@@ -1851,7 +1895,7 @@ const DATA = {
     },
     {
      "n": "Czudar, S. (Sandor)",
-     "r": 1673,
+     "r": 1679,
      "id": 529114,
      "knsb": "8843615",
      "last": {
@@ -1864,7 +1908,7 @@ const DATA = {
     },
     {
      "n": "Kampen van, R. (Rick)",
-     "r": 1763,
+     "r": 1764,
      "id": 538775,
      "knsb": "8690396",
      "last": {
@@ -1877,7 +1921,7 @@ const DATA = {
     },
     {
      "n": "Schor, J.C.W. (Joop)",
-     "r": 1628,
+     "r": 1608,
      "id": 540927,
      "knsb": "9010969",
      "last": {
@@ -1890,19 +1934,19 @@ const DATA = {
     },
     {
      "n": "Souisa, M.J. (Jack)",
-     "r": 1528,
+     "r": 1493,
      "id": 542884,
      "knsb": "9012872"
     },
     {
      "n": "Kooiker, M. (Maurice)",
-     "r": 1655,
+     "r": 1689,
      "id": 547073,
      "knsb": "9074505"
     },
     {
      "n": "Meerkamp van Embden, L.K. (Luuk)",
-     "r": 1660,
+     "r": 1648,
      "id": 550942,
      "knsb": "9113236",
      "last": {
@@ -1915,7 +1959,7 @@ const DATA = {
     },
     {
      "n": "Paradkar, T. (Tanmay)",
-     "r": 1614,
+     "r": 1722,
      "id": 554589,
      "knsb": "8929976",
      "last": {
@@ -2310,19 +2354,19 @@ const DATA = {
    "players": [
     {
      "n": "Drewes, B.A. (Benno)",
-     "r": 1868,
+     "r": 1882,
      "id": 518959,
      "knsb": "7809901"
     },
     {
      "n": "Hakvoort, R.C. (Remy)",
-     "r": 1815,
+     "r": 1802,
      "id": 520785,
      "knsb": "8104998"
     },
     {
      "n": "Karman, E.J. (Evert Jan)",
-     "r": 1706,
+     "r": 1686,
      "id": 521115,
      "knsb": "8150186",
      "last": {
@@ -2335,25 +2379,25 @@ const DATA = {
     },
     {
      "n": "Lammers, H. (Hans)",
-     "r": 1707,
+     "r": 1722,
      "id": 523099,
      "knsb": "8418245"
     },
     {
      "n": "Ersöz, B.H. (Baris)",
-     "r": 1647,
+     "r": 1640,
      "id": 536387,
      "knsb": "8959434"
     },
     {
      "n": "Venema, P. (Philip)",
-     "r": 1786,
+     "r": 1781,
      "id": 542236,
      "knsb": "9025808"
     },
     {
      "n": "Cariga, R.B. (Ricky)",
-     "r": 1631,
+     "r": 1685,
      "id": 550338,
      "knsb": "9106185",
      "last": {
@@ -2366,25 +2410,25 @@ const DATA = {
     },
     {
      "n": "Kroon, B. (Bart)",
-     "r": 1847,
+     "r": 1850,
      "id": 550769,
      "knsb": "8946377"
     },
     {
      "n": "Arafat, S.A. (Serina)",
-     "r": 1621,
+     "r": 1641,
      "id": 550962,
      "knsb": "9110464"
     },
     {
      "n": "Voitsekhovskyi, V.V. (Vadym)",
-     "r": 1731,
+     "r": 1707,
      "id": 552719,
      "knsb": "9128845"
     },
     {
      "n": "Bellamy, L.J. (Linda)",
-     "r": 1603,
+     "r": 1607,
      "id": 557133,
      "knsb": "8837554"
     }
@@ -2571,7 +2615,7 @@ const DATA = {
    "players": [
     {
      "n": "Berg van den, H. (Hildo)",
-     "r": 1676,
+     "r": 1672,
      "id": 516971,
      "knsb": "7437573",
      "last": {
@@ -2584,7 +2628,7 @@ const DATA = {
     },
     {
      "n": "Norden, M.J. (Marc)",
-     "r": 1809,
+     "r": 1814,
      "id": 519525,
      "knsb": "7908978",
      "last": {
@@ -2597,7 +2641,7 @@ const DATA = {
     },
     {
      "n": "Wijgers, B. (Ben)",
-     "r": 1985,
+     "r": 1996,
      "id": 520269,
      "knsb": "8034796",
      "last": {
@@ -2610,13 +2654,13 @@ const DATA = {
     },
     {
      "n": "Dijk van, B. (Bert)",
-     "r": 1639,
+     "r": 1659,
      "id": 520558,
      "knsb": "8077366"
     },
     {
      "n": "Moons, A.C.W. (Andre)",
-     "r": 1715,
+     "r": 1706,
      "id": 524145,
      "knsb": "8543436",
      "last": {
@@ -2629,7 +2673,7 @@ const DATA = {
     },
     {
      "n": "Broekman, L. (Lode)",
-     "r": 1642,
+     "r": 1660,
      "id": 525071,
      "knsb": "8624264",
      "last": {
@@ -2642,7 +2686,7 @@ const DATA = {
     },
     {
      "n": "Khawajeh al, I. (Ibrahim)",
-     "r": 1721,
+     "r": 1756,
      "id": 526481,
      "knsb": "8726795",
      "last": {
@@ -2655,13 +2699,13 @@ const DATA = {
     },
     {
      "n": "Bruijn de, O. (Olivier)",
-     "r": 1819,
+     "r": 1806,
      "id": 527093,
      "knsb": "8771301"
     },
     {
      "n": "Houtrijve van, H.C. (Henk)",
-     "r": 1606,
+     "r": 1587,
      "id": 517109,
      "knsb": "7455173",
      "last": {
@@ -2674,7 +2718,7 @@ const DATA = {
     },
     {
      "n": "Jansen, B. (Bob)",
-     "r": 1735,
+     "r": 1754,
      "id": 539833,
      "knsb": "7878101",
      "last": {
@@ -2872,7 +2916,7 @@ const DATA = {
    "players": [
     {
      "n": "Fokke, H.E. (Erik)",
-     "r": 1667,
+     "r": 1647,
      "id": 515679,
      "knsb": "7184639"
     },
@@ -2910,7 +2954,7 @@ const DATA = {
     },
     {
      "n": "Mulder, L. (Lars)",
-     "r": 1779,
+     "r": 1741,
      "id": 531372,
      "knsb": "8891135"
     },
@@ -2928,13 +2972,13 @@ const DATA = {
     },
     {
      "n": "Cairo, D.E. (David)",
-     "r": 1573,
+     "r": 1618,
      "id": 550174,
      "knsb": "9097902"
     },
     {
      "n": "Sommer, H. (Hugo)",
-     "r": 1662,
+     "r": 1671,
      "id": 543812,
      "knsb": "9038788",
      "last": {
@@ -2947,13 +2991,13 @@ const DATA = {
     },
     {
      "n": "Vreeze de, F. (Frans)",
-     "r": 1619,
+     "r": 1609,
      "id": 512440,
      "knsb": "5967698"
     },
     {
      "n": "Roy, D. (Deepayan)",
-     "r": 1537,
+     "r": 1523,
      "id": 535320,
      "knsb": "8946047",
      "last": {
@@ -3146,7 +3190,7 @@ const DATA = {
    "players": [
     {
      "n": "Bos, B. (Bas)",
-     "r": 1738,
+     "r": 1720,
      "id": 515394,
      "knsb": "7126361"
     },
@@ -3165,7 +3209,7 @@ const DATA = {
     },
     {
      "n": "Bouwman, M. (Michiel)",
-     "r": 1679,
+     "r": 1664,
      "id": 517142,
      "knsb": "7460816",
      "last": {
@@ -3178,13 +3222,13 @@ const DATA = {
     },
     {
      "n": "Lust, A.P. (Arno)",
-     "r": 1717,
+     "r": 1711,
      "id": 517586,
      "knsb": "7544537"
     },
     {
      "n": "Haanen, P. (Piet)",
-     "r": 1676,
+     "r": 1680,
      "id": 528194,
      "knsb": "8818623",
      "last": {
@@ -3197,13 +3241,13 @@ const DATA = {
     },
     {
      "n": "Bossche van den, P. (Paco)",
-     "r": 1746,
+     "r": 1722,
      "id": 541609,
      "knsb": "9018955"
     },
     {
      "n": "Kleef van, T. (Tim)",
-     "r": 1699,
+     "r": 1730,
      "id": 548022,
      "knsb": "9081754",
      "last": {
@@ -3216,7 +3260,7 @@ const DATA = {
     },
     {
      "n": "Biemans, S. (Silvano)",
-     "r": 1810,
+     "r": 1871,
      "id": 551685,
      "knsb": "9121244",
      "last": {
@@ -3268,13 +3312,13 @@ const DATA = {
    "players": [
     {
      "n": "Bovenschen, H. (Hans)",
-     "r": 1673,
+     "r": 1686,
      "id": 514556,
      "knsb": "6750238"
     },
     {
      "n": "Lesman, K.F.P.M. (Karol)",
-     "r": 1644,
+     "r": 1626,
      "id": 521692,
      "knsb": "8237933",
      "last": {
@@ -3287,7 +3331,7 @@ const DATA = {
     },
     {
      "n": "Gomperts, L.J.A. (Pold)",
-     "r": 1586,
+     "r": 1587,
      "id": 522213,
      "knsb": "8292526",
      "last": {
@@ -3300,13 +3344,13 @@ const DATA = {
     },
     {
      "n": "Timmer, A. (André)",
-     "r": 1607,
+     "r": 1621,
      "id": 522590,
      "knsb": "8344655"
     },
     {
      "n": "Wieringa, J.G. (Jan)",
-     "r": 1467,
+     "r": 1461,
      "id": 523908,
      "knsb": "8519456",
      "last": {
@@ -3319,7 +3363,7 @@ const DATA = {
     },
     {
      "n": "Laan, C.J. (Kees)",
-     "r": 1633,
+     "r": 1628,
      "id": 525545,
      "knsb": "8663589",
      "last": {
@@ -3332,13 +3376,13 @@ const DATA = {
     },
     {
      "n": "Simpkins, N. (Nick)",
-     "r": 1441,
+     "r": 1442,
      "id": 527767,
      "knsb": "8802684"
     },
     {
      "n": "Havik, G. (Gilles)",
-     "r": 1761,
+     "r": 1734,
      "id": 544885,
      "knsb": "9031682",
      "last": {
@@ -3390,7 +3434,7 @@ const DATA = {
    "players": [
     {
      "n": "Marcus, A. (Andre)",
-     "r": 1616,
+     "r": 1615,
      "id": 512907,
      "knsb": "6062166",
      "last": {
@@ -3403,7 +3447,7 @@ const DATA = {
     },
     {
      "n": "Peereboom, M.J. (Michiel)",
-     "r": 1692,
+     "r": 1678,
      "id": 515400,
      "knsb": "7127780",
      "last": {
@@ -3416,7 +3460,7 @@ const DATA = {
     },
     {
      "n": "Haastere van, R. (Rob)",
-     "r": 1784,
+     "r": 1811,
      "id": 515701,
      "knsb": "7188698",
      "last": {
@@ -3429,13 +3473,13 @@ const DATA = {
     },
     {
      "n": "Laar van de, A. (Bert)",
-     "r": 1699,
+     "r": 1715,
      "id": 517354,
      "knsb": "7504838"
     },
     {
      "n": "Knoester, N.P.C. (Klaas)",
-     "r": 1634,
+     "r": 1622,
      "id": 517752,
      "knsb": "7576921",
      "last": {
@@ -3454,19 +3498,19 @@ const DATA = {
     },
     {
      "n": "Berg van de, H.G.M. (Henk)",
-     "r": 1611,
+     "r": 1620,
      "id": 520218,
      "knsb": "8029076"
     },
     {
      "n": "Korver, H. (Henri)",
-     "r": 1636,
+     "r": 1641,
      "id": 548834,
      "knsb": "9089256"
     },
     {
      "n": "Neerhof, G.J. (Gertjan)",
-     "r": 1686,
+     "r": 1701,
      "id": 556777,
      "knsb": "7816578"
     }
@@ -3511,7 +3555,7 @@ const DATA = {
    "players": [
     {
      "n": "Markus, G.A. (Gijs)",
-     "r": 1620,
+     "r": 1605,
      "id": 512384,
      "knsb": "5956368",
      "last": {
@@ -3524,7 +3568,7 @@ const DATA = {
     },
     {
      "n": "Beekhuizen, B. (Bas)",
-     "r": 1651,
+     "r": 1640,
      "id": 514461,
      "knsb": "6687923",
      "last": {
@@ -3550,7 +3594,7 @@ const DATA = {
     },
     {
      "n": "Snoep, J. (Jaap)",
-     "r": 1788,
+     "r": 1799,
      "id": 514976,
      "knsb": "6971921",
      "last": {
@@ -3563,7 +3607,7 @@ const DATA = {
     },
     {
      "n": "Mark van der, A. (Arie)",
-     "r": 1766,
+     "r": 1757,
      "id": 514977,
      "knsb": "6971998",
      "last": {
@@ -3589,13 +3633,13 @@ const DATA = {
     },
     {
      "n": "Schoorl, A.E.J. (Adri)",
-     "r": 1747,
+     "r": 1823,
      "id": 515130,
      "knsb": "7061208"
     },
     {
      "n": "Hoogendam, T. (Trijntje)",
-     "r": 1585,
+     "r": 1589,
      "id": 515726,
      "knsb": "7192394"
     },
@@ -3607,13 +3651,13 @@ const DATA = {
     },
     {
      "n": "Reink, G.H. (Geerhard)",
-     "r": 1762,
+     "r": 1773,
      "id": 538081,
      "knsb": "7193846"
     },
     {
      "n": "Hart de, A.T. (Arthur)",
-     "r": 1791,
+     "r": 1798,
      "id": 556877,
      "knsb": "6237407"
     }
@@ -3979,19 +4023,19 @@ const DATA = {
    "players": [
     {
      "n": "Prent, T. (Tom)",
-     "r": 1726,
+     "r": 1729,
      "id": 513405,
      "knsb": "6169900"
     },
     {
      "n": "Groenenberg, H. (Huub)",
-     "r": 1773,
+     "r": 1760,
      "id": 514136,
      "knsb": "6458837"
     },
     {
      "n": "Deuss, L.J. (Ber)",
-     "r": 1882,
+     "r": 1910,
      "id": 515840,
      "knsb": "7221192",
      "last": {
@@ -4004,7 +4048,7 @@ const DATA = {
     },
     {
      "n": "Duivenvoorden, B. (Ben)",
-     "r": 1744,
+     "r": 1733,
      "id": 517708,
      "knsb": "7569408",
      "last": {
@@ -4017,7 +4061,7 @@ const DATA = {
     },
     {
      "n": "Pex, J. (John)",
-     "r": 1683,
+     "r": 1693,
      "id": 517709,
      "knsb": "7569419",
      "last": {
@@ -4030,7 +4074,7 @@ const DATA = {
     },
     {
      "n": "Hagen, T.J. (Tejo)",
-     "r": 1702,
+     "r": 1738,
      "id": 519037,
      "knsb": "7824993",
      "last": {
@@ -4043,7 +4087,7 @@ const DATA = {
     },
     {
      "n": "Karman, E.J. (Evert Jan)",
-     "r": 1706,
+     "r": 1686,
      "id": 521115,
      "knsb": "8150186",
      "last": {
@@ -4056,7 +4100,7 @@ const DATA = {
     },
     {
      "n": "Reynolds, R. (Reynold)",
-     "r": 1717,
+     "r": 1689,
      "id": 537713,
      "knsb": "8977859",
      "last": {
@@ -4069,7 +4113,7 @@ const DATA = {
     },
     {
      "n": "Brouwer, R.E. (Reitze)",
-     "r": 1840,
+     "r": 1796,
      "id": 547783,
      "knsb": "7687911",
      "last": {
@@ -4082,7 +4126,7 @@ const DATA = {
     },
     {
      "n": "Kroon, B. (Bart)",
-     "r": 1847,
+     "r": 1850,
      "id": 550769,
      "knsb": "8946377"
     }
