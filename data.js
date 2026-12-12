@@ -2947,6 +2947,12 @@ const DATA = {
    "venueName": "Huize Lydia",
    "players": [
     {
+     "n": "Vreeze de, F. (Frans)",
+     "r": 1609,
+     "id": 512440,
+     "knsb": "5967698"
+    },
+    {
      "n": "Fokke, H.E. (Erik)",
      "r": 1647,
      "id": 515679,
@@ -2991,6 +2997,19 @@ const DATA = {
      "knsb": "8891135"
     },
     {
+     "n": "Roy, D. (Deepayan)",
+     "r": 1523,
+     "id": 535320,
+     "knsb": "8946047",
+     "last": {
+      "team": "Caissa 6",
+      "games": 6,
+      "avg": 7.33,
+      "min": 6,
+      "max": 8
+     }
+    },
+    {
      "n": "Dam, M. (Maria)",
      "r": 1588,
      "id": 548487,
@@ -3020,25 +3039,6 @@ const DATA = {
       "min": 2,
       "max": 5
      }
-    },
-    {
-     "n": "Vreeze de, F. (Frans)",
-     "r": 1609,
-     "id": 512440,
-     "knsb": "5967698"
-    },
-    {
-     "n": "Roy, D. (Deepayan)",
-     "r": 1523,
-     "id": 535320,
-     "knsb": "8946047",
-     "last": {
-      "team": "Caissa 6",
-      "games": 6,
-      "avg": 7.33,
-      "min": 6,
-      "max": 8
-     }
     }
    ],
    "observed": [
@@ -3053,6 +3053,19 @@ const DATA = {
       "7861832",
       "8213392",
       "9097902"
+     ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "8403219",
+      "8891135",
+      "8462773",
+      "5967698",
+      "7861832",
+      "9097902",
+      "",
+      "8946047"
      ]
     }
    ]
@@ -3221,6 +3234,12 @@ const DATA = {
    "venueName": "Zwanenmeer",
    "players": [
     {
+     "n": "Koopmans, P. (Perry)",
+     "r": 1687,
+     "id": 514471,
+     "knsb": "6711012"
+    },
+    {
      "n": "Bos, B. (Bas)",
      "r": 1720,
      "id": 515394,
@@ -3259,6 +3278,19 @@ const DATA = {
      "knsb": "7544537"
     },
     {
+     "n": "Borowski, L. (Lizet)",
+     "r": 1700,
+     "id": 517668,
+     "knsb": "7558408",
+     "last": {
+      "team": "De Volewijckers 3",
+      "games": 8,
+      "avg": 3.62,
+      "min": 1,
+      "max": 8
+     }
+    },
+    {
      "n": "Haanen, P. (Piet)",
      "r": 1680,
      "id": 528194,
@@ -3276,6 +3308,12 @@ const DATA = {
      "r": 1722,
      "id": 541609,
      "knsb": "9018955"
+    },
+    {
+     "n": "Begum, A. (Ali)",
+     "r": 1501,
+     "id": 543175,
+     "knsb": "9033948"
     },
     {
      "n": "Kleef van, T. (Tim)",
@@ -3302,19 +3340,6 @@ const DATA = {
       "min": 2,
       "max": 2
      }
-    },
-    {
-     "n": "Borowski, L. (Lizet)",
-     "r": 1700,
-     "id": 517668,
-     "knsb": "7558408",
-     "last": {
-      "team": "De Volewijckers 3",
-      "games": 8,
-      "avg": 3.62,
-      "min": 1,
-      "max": 8
-     }
     }
    ],
    "observed": [
@@ -3328,6 +3353,19 @@ const DATA = {
       "7331896",
       "7544537",
       "9081754",
+      "8818623"
+     ]
+    },
+    {
+     "round": 3,
+     "boards": [
+      "9121244",
+      "9081754",
+      "7544537",
+      "7460816",
+      "6711012",
+      "7558408",
+      "9033948",
       "8818623"
      ]
     }
