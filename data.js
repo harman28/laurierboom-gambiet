@@ -5955,7 +5955,7 @@ const DATA = {
    },
    {
     "round": 2,
-    "date": "2026-11-09",
+    "date": "2027-02-22",
     "home": true,
     "opp": "caissa-6",
     "pairing": 2609
